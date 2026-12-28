@@ -21,6 +21,7 @@ class Solution {
 ```
 
 # 2. Count number of odd digits in a number
+
 ```
 class Solution {
     public int countOddDigit(int n) {
@@ -44,6 +45,7 @@ class Solution {
 ```
 
 # 3. Reverse an Integer
+
 ``` 
 class Solution {
     public int reverse(int x) {
@@ -67,7 +69,9 @@ class Solution {
     }
 }
 ```
+
 # 4. Palindrome Number
+
 ```
 class Solution {
     public boolean isPalindrome(int n) {
@@ -89,7 +93,9 @@ class Solution {
 
 }
 ```
+
 # 5. Return the Largest Digit in a Number
+
 ```
 class Solution {
     public int largestDigit(int n) {
@@ -109,6 +115,30 @@ class Solution {
         }
         return largest;
 
+
+    }
+}
+```
+
+# 6. Factorial of a given number
+
+```
+class Solution {
+    public int factorial(int n) {
+        if(n < 0){  // negitive numbers factorial is undefined so '0'
+            return 0;
+        }
+        if(n == 0){
+            return 1;
+        }
+        int t = 1;
+        int answer = 1;
+
+        while( t <= n){
+            answer = answer * t;
+            t++;
+        }
+        return answer;
 
     }
 }

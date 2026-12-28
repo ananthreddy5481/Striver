@@ -67,4 +67,49 @@ class Solution {
     }
 }
 ```
+# 4. Palindrome Number
+```
+class Solution {
+    public boolean isPalindrome(int n) {
+        int temp = n;
+        int rev = 0 ;
+        while (temp != 0){
+            rev = rev * 10 + (temp%10);
+            temp = temp /10;
+        }
 
+
+        if( rev == n){
+            return true;
+        }
+        else{
+            return false;
+        }
+    }
+
+}
+```
+# 5. Return the Largest Digit in a Number
+```
+class Solution {
+    public int largestDigit(int n) {
+        if(n ==0){
+            return 0;
+        }
+        n = Math.abs(n);
+        int largest = Integer.MIN_VALUE;
+        int temp = n;
+        int digit = 0;
+        while(temp != 0){
+            digit = temp % 10;
+            if(largest < digit){
+                largest = digit;
+            }
+            temp = temp /10;
+        }
+        return largest;
+
+
+    }
+}
+```

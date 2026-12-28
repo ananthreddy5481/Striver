@@ -42,3 +42,29 @@ class Solution {
     }
 }
 ```
+
+# 3. Reverse an Integer
+``` 
+class Solution {
+    public int reverse(int x) {
+        String rev = "";
+        int tmp = x;
+
+        while (tmp != 0) {
+            rev = rev + Math.abs(tmp % 10);
+            tmp = tmp / 10;
+        }
+
+        if (x < 0) {
+            rev = "-" + rev;
+        }
+
+        try {
+            return Integer.parseInt(rev);
+        } catch (NumberFormatException e) {
+            return 0;
+        }
+    }
+}
+```
+

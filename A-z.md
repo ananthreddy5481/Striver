@@ -143,3 +143,31 @@ class Solution {
     }
 }
 ```
+
+# 7. Check if the Number is Armstrong
+```
+class Solution {
+    public boolean isArmstrong(int n) {
+        if( n < 0){
+            n = Math.abs(n);
+        }
+        
+        int temp = n;
+        int digit =0;
+        int sum = 0;
+        while(temp != 0){
+            digit = temp % 10;
+            sum = sum + (int) Math.pow(digit,3);
+
+            temp = temp / 10;
+        }
+        if(sum == n){
+            return true;
+        }
+        else{
+            return false;
+        }
+
+    }
+}
+```

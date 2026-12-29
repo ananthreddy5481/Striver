@@ -175,3 +175,31 @@ class Solution {
     }
 }
 ```
+
+# 8. Check for Perfect Number
+```
+class Solution {
+    public boolean isPerfect(int n) {
+
+        if( n <= 0){
+            return false;
+        }
+        int i = 1;
+        int sum = 0;
+        while(i <= n/2){
+            if(n % i == 0){
+                sum = sum + i;
+            }
+            i++;
+        }
+        if(sum == n){
+            return true;
+        }
+        else{
+            return false;
+        }
+
+
+    }
+}
+```

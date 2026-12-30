@@ -292,12 +292,29 @@ class Solution {
             }
         }
         return lcm;
-
     }
 }
 ```
 
+# 13. Divisors of a Number
+```
+import java.util.Arrays;
 
+class Solution {
+    public int[] divisors(int n) {
+
+        int k = 0;
+        int[] arr = new int[n];
+        for (int i =1 ; i <= n; i++){
+
+            if(n%i == 0){
+                arr[k] = i;
+
+                k++;
+            }
+
+        }
+        return Arrays.copyOf(arr, k);
 
     }
 }

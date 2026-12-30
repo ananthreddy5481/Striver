@@ -226,3 +226,31 @@ class Solution {
     }
 }
 ```
+
+# 10. Count of Prime Numbers till N
+```
+class Solution {
+    public int primeUptoN(int n) {
+        if(n <= 1){
+            return 0;
+        }
+
+        int count = 0; 
+        int div_count = 0;
+        for (int i = 2 ; i <= n ; i++){
+            for (int j = 1; j <= i ; j++){
+                
+                if(i%j == 0){
+                    div_count ++;
+                }
+            }
+            if(div_count == 2){
+                count++;
+            }
+            div_count = 0;
+        }
+        return count;
+        
+    }
+}
+```
